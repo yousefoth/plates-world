@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/icon.png" width="110" alt="Alam Allawhat logo" />
+  <img src="assets/icon.png" width="110" alt="Plates World logo" />
 </p>
 
-<h1 align="center">عالم اللوحات · Alam Allawhat</h1>
+<h1 align="center">عالم اللوحات · Plates World</h1>
 
 <p align="center">
   A mobile marketplace for buying and selling distinctive vehicle license plates in Saudi Arabia.
@@ -33,8 +33,8 @@
 ## 🚀 Getting started
 
 ```bash
-git clone https://github.com/yousefoth/alam-allawhat.git
-cd alam-allawhat
+git clone https://github.com/yousefoth/plates-world.git
+cd plates-world
 npm install
 cp .env.example .env   # then add your Supabase URL and key
 npx expo start
